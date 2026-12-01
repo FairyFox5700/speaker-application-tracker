@@ -226,6 +226,26 @@
       id: 'google-developer-community', name: 'Google Developer Community', category: 'Travel grant program',
       url: 'https://developers.google.com/community', purpose: 'Google Developer community programs, occasionally including speaker/travel support for community events.',
       notes: '', lastCheckedAt: null
+    },
+    {
+      id: 'ndc-conferences', name: 'NDC Conferences', category: 'CFP discovery platform',
+      url: 'https://ndcconferences.com/', purpose: 'Direct CFP listings across all NDC events (Oslo, London, Copenhagen, Porto and others); NDC often sponsors speaker travel and accommodation.',
+      notes: '', lastCheckedAt: null
+    },
+    {
+      id: 'microsoft-tech-community', name: 'Microsoft Tech Community', category: 'CFP discovery platform',
+      url: 'https://techcommunity.microsoft.com/', purpose: 'Microsoft community/MVP speaker boards and event announcements; occasionally includes fully funded community speaking calls.',
+      notes: '', lastCheckedAt: null
+    },
+    {
+      id: 'apache-travel-assistance', name: 'Apache Software Foundation (TAC)', category: 'Travel grant program',
+      url: 'https://tac.apache.org/', purpose: 'Travel Assistance Committee covers airfare/train, accommodation and conference fees for ASF-related events (merit-based, limited funding).',
+      notes: '', lastCheckedAt: null
+    },
+    {
+      id: 'pycon-financial-assistance', name: 'PyCon US Financial Assistance', category: 'Travel grant program',
+      url: 'https://us.pycon.org/', purpose: 'PyCon US financial aid program for attendees/speakers in the Python ecosystem (travel, hotel and/or registration support; check the current year\u2019s page for terms).',
+      notes: '', lastCheckedAt: null
     }
   ];
 

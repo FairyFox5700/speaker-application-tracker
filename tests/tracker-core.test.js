@@ -115,13 +115,20 @@ test('merges the generated Confs.tech catalog alongside Sessionize', () => {
 });
 
 test('ships a source map of CFP discovery platforms and travel-grant programs', () => {
-  assert.equal(core.SEED_SOURCES.length >= 8, true);
+  assert.equal(core.SEED_SOURCES.length >= 12, true);
   assert.equal(core.SEED_SOURCES.every(item => item.id && item.name && item.url && item.category), true);
   const discovery = core.SEED_SOURCES.filter(item => item.category === 'CFP discovery platform');
   const grants = core.SEED_SOURCES.filter(item => item.category === 'Travel grant program');
-  assert.equal(discovery.length >= 5, true);
-  assert.equal(grants.length >= 3, true);
-  assert.deepEqual(discovery.map(item => item.name).sort(), ['CFP Land', 'CallingAllPapers', 'Confs.tech', 'PaperCall', 'Sessionize'].sort());
+  assert.equal(discovery.length >= 7, true);
+  assert.equal(grants.length >= 5, true);
+  assert.deepEqual(
+    discovery.map(item => item.name).sort(),
+    ['CFP Land', 'CallingAllPapers', 'Confs.tech', 'Microsoft Tech Community', 'NDC Conferences', 'PaperCall', 'Sessionize'].sort()
+  );
+  assert.deepEqual(
+    grants.map(item => item.name).sort(),
+    ['Apache Software Foundation (TAC)', 'CNCF', 'Google Developer Community', 'Linux Foundation Events', 'PyCon US Financial Assistance'].sort()
+  );
 });
 
 test('reconciles saved source check-in state across reloads without losing new catalog entries', () => {
