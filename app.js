@@ -10,7 +10,7 @@
   const $ = id => document.getElementById(id);
   const els = {
     list: $('opportunityList'), talks: $('talkList'), empty: $('emptyState'), count: $('resultCount'),
-    search: $('search'), statusFilter: $('statusFilter'), sourceFilter: $('sourceFilter'), deadlineFilter: $('deadlineFilter'), priorityFilter: $('priorityFilter'), travelFilter: $('travelFilter'), cityFilter: $('cityFilter'),
+    search: $('search'), statusFilter: $('statusFilter'), sourceFilter: $('sourceFilter'), deadlineFilter: $('deadlineFilter'), priorityFilter: $('priorityFilter'), travelFilter: $('travelFilter'), cityFilter: $('cityFilter'), hideOnlineFilter: $('hideOnlineFilter'),
     researchList: $('researchList'), researchSearch: $('researchSearch'), researchCount: $('researchCount'), researchEmpty: $('researchEmpty'),
     enginePanel: $('enginePanel'), engineTitle: $('engineTitle'), engineStatus: $('engineStatus'), engineBody: $('engineBody'), engineRetry: $('engineRetry'), engineCancel: $('engineCancel'),
     sourcesList: $('sourcesList'), sourcesCount: $('sourcesCount'),
@@ -44,7 +44,7 @@
   }
 
   function currentFilters() {
-    return {search: els.search.value, status: els.statusFilter.value, source: els.sourceFilter.value, deadline: els.deadlineFilter.value, priority: els.priorityFilter.value, travel: els.travelFilter.value, city: els.cityFilter.value};
+    return {search: els.search.value, status: els.statusFilter.value, source: els.sourceFilter.value, deadline: els.deadlineFilter.value, priority: els.priorityFilter.value, travel: els.travelFilter.value, city: els.cityFilter.value, hideOnline: els.hideOnlineFilter.checked};
   }
 
   function populateCityFilter() {
@@ -232,6 +232,7 @@
     els.priorityFilter.value = 'all';
     els.travelFilter.value = 'all';
     els.cityFilter.value = 'all';
+    els.hideOnlineFilter.checked = false;
     render();
   }
 

@@ -421,6 +421,7 @@
         if (f.travel === 'online' && travel !== 'Online / no trip') return false;
         if (f.travel === 'unstated' && (travel === 'Travel sponsored' || travel === 'Online / no trip')) return false;
       }
+      if (f.hideOnline && inferTravelSupport(item) === 'Online / no trip') return false;
       if (f.deadline && f.deadline !== 'all') {
         const key = deadlineState(item.deadlineDate, now).key;
         if (f.deadline === 'open' && !['today', 'critical', 'soon', 'upcoming', 'later'].includes(key)) return false;
