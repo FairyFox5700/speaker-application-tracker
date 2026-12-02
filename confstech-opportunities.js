@@ -4,47 +4,13 @@
   root.ConfsTechOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2026-11-30T17:27:06.907429+00:00",
-  "cutoff": "2026-11-30",
+  "generatedAt": "2026-12-02T00:23:22.409405+00:00",
+  "cutoff": "2026-12-02",
   "checkedFiles": 24,
   "missingFiles": 8,
-  "retainedCount": 7,
+  "retainedCount": 6,
   "minimumMatchScore": 2,
   "items": [
-    {
-      "id": "confstech-devopsday-la-2027",
-      "name": "DevOpsDay LA",
-      "category": "Confs.tech opportunity",
-      "eventDate": "2027-04-02",
-      "deadlineDate": "2026-12-01",
-      "deadlineTimezone": "UTC",
-      "location": "Pasadena, CA, U.S.A.",
-      "deliveryMode": "In-person",
-      "sourceType": "Confs.tech CFP",
-      "source": "Confs.tech open conference dataset",
-      "sourceUrl": "http://devopsdays.org/events/2027-los-angeles/propose",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.4,
-      "matchScore": 4,
-      "travelSupport": "Not stated",
-      "travelDetails": "Confs.tech does not publish travel-support details; check the CFP page.",
-      "topics": [
-        "Cloud / DevOps"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
-    },
     {
       "id": "confstech-dutch-ai-conference-2027",
       "name": "Dutch AI Conference",
@@ -77,7 +43,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
+      "lastUpdated": "2026-12-02"
     },
     {
       "id": "confstech-cityai-by-cityjs-conference-2027",
@@ -111,7 +77,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
+      "lastUpdated": "2026-12-02"
     },
     {
       "id": "confstech-ai-coding-summit-asia-2027",
@@ -145,7 +111,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
+      "lastUpdated": "2026-12-02"
     },
     {
       "id": "confstech-3rd-international-conference-on-artificial-intelligence-and-data-science-2027",
@@ -179,7 +145,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
+      "lastUpdated": "2026-12-02"
     },
     {
       "id": "confstech-ai-in-production-2027",
@@ -213,7 +179,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
+      "lastUpdated": "2026-12-02"
     },
     {
       "id": "confstech-accelerate-tomorrow-ai-summit-2027",
@@ -247,7 +213,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-11-30"
+      "lastUpdated": "2026-12-02"
     }
   ]
 };
