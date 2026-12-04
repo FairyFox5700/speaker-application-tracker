@@ -19,6 +19,7 @@ A local-first CFP and speaker-application pipeline focused on agentic systems, A
 - Computed deadline urgency (never stored as a stale status)
 - Application pipeline statuses and inline status updates
 - Deterministic talk-to-CFP matching with visible reasons
+- Four reusable talk concepts, including an evidence-backed agent-swarm talk with practical takeaways and direct source links
 - Search and combined status/deadline/priority filters
 - Add, edit, and delete opportunities
 - Browser persistence under `speakerTracker:v5`, including refresh-safe statuses and dismissals
