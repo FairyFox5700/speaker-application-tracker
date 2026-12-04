@@ -54,6 +54,16 @@ test('sources is a fourth browsable view tracking discovery platforms and travel
   assert.match(app, /data-check-source-id/);
 });
 
+test('talk cards expose evidence links and practical takeaways', () => {
+  const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
+  const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
+  assert.match(app, /talk\.resources/);
+  assert.match(app, /talk\.takeaways/);
+  assert.match(app, /rel="noopener noreferrer"/);
+  assert.match(css, /\.talk-resources/);
+  assert.match(css, /\.talk-takeaways/);
+});
+
 test('mobile CSS prevents page overflow and keeps controls touch sized', () => {
   const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
   assert.match(css, /overflow-wrap:\s*anywhere/);

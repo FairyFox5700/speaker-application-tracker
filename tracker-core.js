@@ -276,6 +276,26 @@
       topics: ['Agentic AI', 'Human in the loop', 'Enterprise AI'],
       audience: ['Architects', 'Engineering leaders'],
       demoReady: false
+    },
+    {
+      id: 'scaling-agent-swarms',
+      title: 'Scaling Agent Swarms Without Scaling Chaos',
+      pitch: 'A field-report-driven architecture talk on coordinating large, long-running agent systems without turning messaging, infrastructure, evaluation, and safety into bottlenecks.',
+      stage: 'Draft',
+      topics: ['Agentic AI', 'AI Infrastructure', 'Event-Driven Architecture', 'Evaluation', 'Security'],
+      audience: ['Developers', 'Architects', 'Engineering leaders'],
+      demoReady: false,
+      takeaways: [
+        'Capacity-plan for wait-heavy, sparse workloads rather than multiplying peak compute by agent count.',
+        'Use scoped channels, threads, and targeted notifications; broadcast fan-out can create a request storm.',
+        'Grow swarms progressively and stagger arrivals so later agents can reuse context instead of duplicating work.',
+        'Gate changes with realistic evaluations, review, recovery checkpoints, identity boundaries, and a real halt path.'
+      ],
+      resources: [
+        {label: 'Ali Pourshahid — event-driven swarm perspective', url: 'https://www.linkedin.com/posts/pourshahid_aiagents-multiagent-eda-share-7532082040792416256-NsDt/'},
+        {label: 'Hugging Face — Scaling Swarms to Thousands of Agents', url: 'https://huggingfaceswarms-scaling-swarms.hf.space/'},
+        {label: 'Katelyn Lesse — engineering problems created by multi-agent systems', url: 'https://x.com/katelyn_lesse/article/2114542280535318557'}
+      ]
     }
   ];
 
@@ -460,6 +480,14 @@
     return [...known, ...custom];
   }
 
+  function reconcileTalks(savedTalks) {
+    if (!Array.isArray(savedTalks) || savedTalks.length === 0) return [];
+    const savedById = new Map(savedTalks.map(item => [item.id, item]));
+    const known = SEED_TALKS.map(item => savedById.has(item.id) ? {...item, ...savedById.get(item.id)} : clone(item));
+    const knownIds = new Set(SEED_TALKS.map(item => item.id));
+    return [...known, ...savedTalks.filter(item => !knownIds.has(item.id))];
+  }
+
   function loadState(storage) {
     const store = storage || (typeof localStorage !== 'undefined' ? localStorage : null);
     if (!store) return initialState();
@@ -480,7 +508,7 @@
             return merged;
           });
           const custom = parsed.opportunities.filter(item => !catalogIds.has(item.id) && !dismissed.has(item.id));
-          return {...parsed, opportunities: [...catalog, ...custom], dismissedIds: [...dismissed], sources: reconcileSources(parsed.sources)};
+          return {...parsed, opportunities: [...catalog, ...custom], talks: reconcileTalks(parsed.talks), dismissedIds: [...dismissed], sources: reconcileSources(parsed.sources)};
         }
       } catch (_) {}
     }

@@ -84,7 +84,11 @@
   }
 
   function renderTalks() {
-    els.talks.innerHTML = state.talks.map(talk => `<article class="talk-card"><p class="kicker">${escapeHtml(talk.stage.toUpperCase())}${talk.demoReady ? ' · DEMO READY' : ''}</p><h3>${escapeHtml(talk.title)}</h3><p>${escapeHtml(talk.pitch)}</p><div class="chips">${talk.topics.map(topic => `<span class="chip">${escapeHtml(topic)}</span>`).join('')}</div></article>`).join('');
+    els.talks.innerHTML = state.talks.map(talk => {
+      const takeaways = (talk.takeaways || []).map(item => `<li>${escapeHtml(item)}</li>`).join('');
+      const resources = (talk.resources || []).map(item => `<a href="${escapeHtml(researchUi.safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.label)}</a>`).join('');
+      return `<article class="talk-card"><p class="kicker">${escapeHtml(talk.stage.toUpperCase())}${talk.demoReady ? ' · DEMO READY' : ''}</p><h3>${escapeHtml(talk.title)}</h3><p>${escapeHtml(talk.pitch)}</p><div class="chips">${talk.topics.map(topic => `<span class="chip">${escapeHtml(topic)}</span>`).join('')}</div>${takeaways ? `<div class="talk-takeaways"><strong>Audience takeaways</strong><ul>${takeaways}</ul></div>` : ''}${resources ? `<div class="talk-resources"><strong>Evidence pack</strong>${resources}</div>` : ''}</article>`;
+    }).join('');
   }
 
   function renderResearch() {

@@ -150,3 +150,35 @@ test('reconciles saved source check-in state across reloads without losing new c
   const confsTech = state.sources.find(item => item.id === 'confs-tech');
   assert.equal(confsTech.lastCheckedAt, null);
 });
+
+test('ships an evidence-backed agent-swarm talk from the shared resources', () => {
+  const talk = core.SEED_TALKS.find(item => item.id === 'scaling-agent-swarms');
+  assert.ok(talk);
+  assert.match(talk.title, /agent swarms/i);
+  assert.equal(talk.stage, 'Draft');
+  assert.equal(talk.resources.length, 3);
+  assert.deepEqual(
+    talk.resources.map(item => item.url),
+    [
+      'https://www.linkedin.com/posts/pourshahid_aiagents-multiagent-eda-share-7532082040792416256-NsDt/',
+      'https://huggingfaceswarms-scaling-swarms.hf.space/',
+      'https://x.com/katelyn_lesse/article/2114542280535318557'
+    ]
+  );
+  assert.equal(talk.takeaways.length >= 4, true);
+});
+
+test('catalog refresh adds new seed talks to an older saved tracker', () => {
+  const oldTalks = core.SEED_TALKS.filter(item => item.id !== 'scaling-agent-swarms');
+  const storage = {
+    getItem: () => JSON.stringify({
+      version: 5,
+      opportunities: core.SEED_OPPORTUNITIES,
+      talks: oldTalks,
+      dismissedIds: [],
+      sources: []
+    })
+  };
+  const state = core.loadState(storage);
+  assert.equal(state.talks.some(item => item.id === 'scaling-agent-swarms'), true);
+});
