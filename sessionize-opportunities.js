@@ -4,91 +4,14 @@
   root.SessionizePublicOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2026-12-14T23:27:49.949695+00:00",
-  "cutoff": "2026-12-14",
-  "candidatePages": 801,
+  "generatedAt": "2026-12-16T01:33:58.453315+00:00",
+  "cutoff": "2026-12-16",
+  "candidatePages": 798,
   "retainedCount": 143,
   "minimumMatchScore": 11,
   "errorCount": 0,
   "errors": [],
   "items": [
-    {
-      "id": "sessionize-vslailmshq27",
-      "name": "Visual Studio Live! & Artificial Intelligence Live! @ Microsoft HQ 2027",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-08-02",
-      "deadlineDate": "2026-12-14",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "Hybrid",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/VSLAILMSHQ27/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 1,
-      "matchScore": 21,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Agentic AI",
-        "Azure",
-        "Copilot",
-        "AI Engineering",
-        "RAG / MCP",
-        "Microsoft Data",
-        "Cloud / DevOps"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "High",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
-    },
-    {
-      "id": "sessionize-tmclmshq27",
-      "name": "TechMentor & Cybersecurity Live @ Microsoft HQ 2027",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-08-09",
-      "deadlineDate": "2026-12-14",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "Hybrid",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/TMCLMSHQ27/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.67,
-      "matchScore": 12,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Azure",
-        "Copilot",
-        "AI Engineering",
-        "Cloud / DevOps"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
-    },
     {
       "id": "sessionize-devjvm-2027",
       "name": "DEVJVM 2027",
@@ -125,7 +48,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-first-ever-community-day-rajkot",
@@ -162,7 +85,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-m365-community-day-st-louis-2027",
@@ -199,7 +122,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-fokus-2027",
@@ -235,7 +158,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-scottish-microsoft-security-commu",
@@ -271,7 +194,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-nodesai-2027",
@@ -307,7 +230,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-codemotion-roma-2027",
@@ -346,7 +269,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-copilot-summit-01-02-juni-2027",
@@ -382,7 +305,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-devfest-udaipur-2026",
@@ -418,7 +341,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-tirana-20",
@@ -455,7 +378,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-cncf-montreal",
@@ -493,7 +416,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-teamsnue",
@@ -529,7 +452,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-engineering-summit-2027",
@@ -568,7 +491,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-cncf-ottawa",
@@ -606,7 +529,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-ndac",
@@ -643,7 +566,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-sqlday-2027",
@@ -683,7 +606,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-data-saturday-croatia-2027",
@@ -722,7 +645,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-copilot-collective-oc",
@@ -760,7 +683,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-germany-2027",
@@ -799,7 +722,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-wpngermany",
@@ -837,7 +760,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-cloud-native-south-florida",
@@ -876,7 +799,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-microsoft-intelligence-data-platform-es",
@@ -915,7 +838,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-women-in-tech-malaga-conference-2027",
@@ -954,7 +877,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-austin-acm-meetup",
@@ -993,7 +916,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-governance-and-data-security-show",
@@ -1031,7 +954,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-azuresingapore2026",
@@ -1069,7 +992,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-van",
@@ -1106,7 +1029,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-house-of-fabric",
@@ -1143,7 +1066,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-microsoft-fabric-usergroup-austria",
@@ -1180,7 +1103,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-microsoft-fabric-builders-hub-hyderabad",
@@ -1217,7 +1140,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-azurepoland",
@@ -1254,7 +1177,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-mtg",
@@ -1291,44 +1214,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
-    },
-    {
-      "id": "sessionize-microsoft-azure-skillup-tamilnadu-sessio2859",
-      "name": "Microsoft Azure Skillup Tamilnadu Session 2026",
-      "category": "Sessionize opportunity",
-      "eventDate": "2026-12-31",
-      "deadlineDate": "2026-12-31",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "In-person",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/microsoft-azure-skillup-tamilnadu-sessio2859/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.67,
-      "matchScore": 12,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Azure",
-        "AI Engineering",
-        "RAG / MCP",
-        "Microsoft Data"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-smartbytes",
@@ -1365,81 +1251,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
-    },
-    {
-      "id": "sessionize-technexus-community-blr",
-      "name": "TechNexus Community Bengaluru CFS 2026",
-      "category": "Sessionize opportunity",
-      "eventDate": "2026-12-31",
-      "deadlineDate": "2026-12-31",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "In-person",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/technexus-community-blr/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.67,
-      "matchScore": 12,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Azure",
-        "AI Engineering",
-        "RAG / MCP",
-        "Microsoft Data"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
-    },
-    {
-      "id": "sessionize-technexus-community-chennai-cfs-2026",
-      "name": "TechNexus Community Chennai 2026",
-      "category": "Sessionize opportunity",
-      "eventDate": "2026-12-31",
-      "deadlineDate": "2026-12-31",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "In-person",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/technexus-community-chennai-cfs-2026/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.67,
-      "matchScore": 12,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Azure",
-        "AI Engineering",
-        "RAG / MCP",
-        "Microsoft Data"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-adoption-first-a-microsoft-user-group",
@@ -1475,7 +1287,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dynamicscon-regional-west-canada-2027",
@@ -1511,7 +1323,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-norwegian-microsoft-tech-community5117",
@@ -1547,7 +1359,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-gppb2027pl",
@@ -1585,7 +1397,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-practically-ai-january-2027-lightning-talks",
@@ -1622,7 +1434,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-cncf-hosted-co-located-events-europe-2027",
@@ -1660,7 +1472,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-agent-bootcamp",
@@ -1696,7 +1508,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-teamscommunityday-2027",
@@ -1733,7 +1545,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-arlington-microsoft-fabric-user-group",
@@ -1770,7 +1582,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-workplace-ninjas-norway-2027",
@@ -1809,7 +1621,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-umbraco-spark-2027",
@@ -1846,7 +1658,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-fcaic",
@@ -1883,7 +1695,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-jax-architecture-summit",
@@ -1921,7 +1733,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-2027-schweiz",
@@ -1961,7 +1773,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-iceberg-summit-2027",
@@ -1998,7 +1810,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dxday-2027-ai-edition",
@@ -2035,7 +1847,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-pytorch-conference-europe-2027",
@@ -2071,7 +1883,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-eppc27",
@@ -2088,8 +1900,8 @@
       "sourceStatus": "CFP open",
       "sourceScore": 0.89,
       "matchScore": 16,
-      "travelSupport": "Travel sponsored",
-      "travelDetails": "3 nights accommodation covered in conference hotel.",
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
       "topics": [
         "Azure",
         "Copilot",
@@ -2109,7 +1921,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-east-of-england-summit-2027",
@@ -2146,7 +1958,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-agent-bootcamp-2",
@@ -2183,7 +1995,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-azure-ai-connect-2027",
@@ -2219,7 +2031,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-rubyconf-2027",
@@ -2255,7 +2067,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-collab-rewired-26",
@@ -2292,7 +2104,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-aaifkolkata",
@@ -2329,7 +2141,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-techmang27-professional-edition",
@@ -2367,7 +2179,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ndc-oslo-2027",
@@ -2404,7 +2216,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-techmang27-student-edition",
@@ -2440,7 +2252,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-ai-bootcamp-castellon-2027",
@@ -2477,7 +2289,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-castellon-2027",
@@ -2514,7 +2326,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-agent-substrate-day-barcelona",
@@ -2550,13 +2362,13 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-devworld-new-york-2027",
       "name": "AI DevWorld New York 2027",
       "category": "Sessionize opportunity",
-      "eventDate": "2027-06-16",
+      "eventDate": "2027-06-15",
       "deadlineDate": "2027-01-21",
       "deadlineTimezone": "UTC",
       "location": "Location not stated",
@@ -2587,7 +2399,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-powerplatform-bootcamp-valencia-2027",
@@ -2624,13 +2436,13 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-developerweek-new-york-2027",
       "name": "DeveloperWeek New York 2027",
       "category": "Sessionize opportunity",
-      "eventDate": "2027-06-16",
+      "eventDate": "2027-06-15",
       "deadlineDate": "2027-01-22",
       "deadlineTimezone": "UTC",
       "location": "Location not stated",
@@ -2664,7 +2476,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-makeit-ai-jcon-2027",
@@ -2703,7 +2515,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-2027edomex",
@@ -2740,7 +2552,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-globalpowerplatformbootcamp-2027queretaro",
@@ -2777,7 +2589,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-node-by-sharegate",
@@ -2813,7 +2625,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-n27cl",
@@ -2850,7 +2662,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-data-ai-costarica",
@@ -2888,7 +2700,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-gum365-communitydays-trimestriels",
@@ -2924,7 +2736,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-techorama-2027-belgium",
@@ -2962,7 +2774,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-up-powerbiclub",
@@ -3002,7 +2814,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-data-point-prague-2027",
@@ -3041,7 +2853,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-devfest-budapest-2026-on-campus",
@@ -3080,7 +2892,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-azure-portugal-2027",
@@ -3119,7 +2931,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-ai-bootcamp-2027-valencia",
@@ -3156,7 +2968,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-community-conference-dallas-2027",
@@ -3193,7 +3005,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-data-conference-switzerland-2027",
@@ -3230,7 +3042,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-gppb-pune-2027",
@@ -3267,7 +3079,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-bizappslatamsummit-27",
@@ -3303,7 +3115,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ispe-nordic-quality-summit-2027",
@@ -3339,7 +3151,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-replay-2027",
@@ -3375,7 +3187,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-west-michigan-m365-community-day-2026-c",
@@ -3411,7 +3223,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-span-cyber-security-arena-2027",
@@ -3448,7 +3260,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-power-platform-bootcamp-buenos-aires-2027",
@@ -3487,7 +3299,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-2027-aba",
@@ -3525,7 +3337,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-acdau-2027-online",
@@ -3564,7 +3376,45 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
+    },
+    {
+      "id": "sessionize-soug-day-bern-2027",
+      "name": "SOUG Day Bern 2027",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-03-05",
+      "deadlineDate": "2027-02-07",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "Hybrid",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/soug-day-bern-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.78,
+      "matchScore": 14,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering",
+        "Microsoft Data",
+        "Cloud / DevOps"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-databricks-skane-meetup-feb-2027",
@@ -3601,7 +3451,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-platformcon-live-day-london-2027",
@@ -3638,7 +3488,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-platformcon-new-york-2027",
@@ -3675,7 +3525,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-platformcon-virtual-2027",
@@ -3712,7 +3562,79 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
+    },
+    {
+      "id": "sessionize-agenticcon-berlin-2027",
+      "name": "AgenticCon Berlin 2027",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-06-02",
+      "deadlineDate": "2027-02-07",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/agenticcon-berlin-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.61,
+      "matchScore": 11,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-16"
+    },
+    {
+      "id": "sessionize-agenticcon-berlin-public-sector-2027",
+      "name": "AgenticCon Berlin Public Sector 2027",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-06-02",
+      "deadlineDate": "2027-02-07",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/agenticcon-berlin-public-sector-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.61,
+      "matchScore": 11,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-pytorch-conference-europe-2027-posters",
@@ -3748,7 +3670,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-gppb-dubai-2027",
@@ -3787,7 +3709,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-gppb-2027-caba",
@@ -3824,7 +3746,45 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
+    },
+    {
+      "id": "sessionize-kcd-helsinki-2027",
+      "name": "KCD Helsinki 2027",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-05-19",
+      "deadlineDate": "2027-02-15",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/kcd-helsinki-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.83,
+      "matchScore": 15,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering",
+        "RAG / MCP",
+        "Cloud / DevOps"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "High",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-innovate-qa-2027",
@@ -3860,7 +3820,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-tech-tactics-in-education-spring-2027",
@@ -3897,7 +3857,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-orlando-code-camp-2027",
@@ -3912,13 +3872,14 @@
       "source": "Sessionize public open CFP",
       "sourceUrl": "https://sessionize.com/orlando-code-camp-2027/",
       "sourceStatus": "CFP open",
-      "sourceScore": 0.94,
-      "matchScore": 17,
+      "sourceScore": 1,
+      "matchScore": 21,
       "travelSupport": "Not stated",
       "travelDetails": "Speaker travel support is not stated on the public CFP page.",
       "topics": [
         "Agentic AI",
         "Azure",
+        "Copilot",
         "AI Engineering",
         "RAG / MCP",
         "Microsoft Data",
@@ -3936,7 +3897,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ssugcro27",
@@ -3974,7 +3935,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-oaiconference-2027",
@@ -4011,7 +3972,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-m365-saturday-pune-2027",
@@ -4048,7 +4009,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-wearedevelopers-world-congress-2027-eu",
@@ -4086,7 +4047,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-azure-collabdays",
@@ -4123,7 +4084,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-percona-live-bayarea-2027",
@@ -4160,7 +4121,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-washington-dc-power-platform-user-group",
@@ -4197,7 +4158,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dynamicscon-regional-latam-2027",
@@ -4233,7 +4194,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dayofdatajax",
@@ -4270,7 +4231,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-genesys-ai",
@@ -4306,7 +4267,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-ai-native-devcon-ldn-2027",
@@ -4343,7 +4304,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-wearedevelopers-world-congress-2027-no",
@@ -4381,7 +4342,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-copilotverse-global-user-group",
@@ -4417,7 +4378,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-power-platform-user-group-albania",
@@ -4454,7 +4415,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dynamicscon-regional-midwest-usa",
@@ -4490,7 +4451,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-stl-m365-ug",
@@ -4526,7 +4487,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-bsides-krakow-2027",
@@ -4565,7 +4526,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-global-ai-community-seattle",
@@ -4603,7 +4564,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-gdg-brescia-meetup",
@@ -4641,7 +4602,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dugnewjersey",
@@ -4677,7 +4638,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-clt-data",
@@ -4716,7 +4677,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-vllm-meetup-toronto",
@@ -4752,7 +4713,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-azure-user-group-vadodara",
@@ -4789,7 +4750,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dev-talk",
@@ -4829,7 +4790,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-london-ai-usergroup",
@@ -4866,7 +4827,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-codingbunker",
@@ -4904,7 +4865,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-comunidad-costa-rica-power-bi-26-27",
@@ -4941,7 +4902,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-claude-community-vienna",
@@ -4978,7 +4939,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-nwscug",
@@ -5014,7 +4975,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-power-bi-and-fabric-manchester-ug-2026",
@@ -5051,7 +5012,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-cincydata",
@@ -5089,7 +5050,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-devtalks-podcast",
@@ -5126,7 +5087,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-workplace-ninjas-denmark-2027",
@@ -5162,7 +5123,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-wpninjasbe",
@@ -5198,7 +5159,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-cloud-native-melbourne",
@@ -5235,7 +5196,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-aaif-seattle-talks",
@@ -5271,7 +5232,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-dot-net-liverpool-meetup-speakers-wanted",
@@ -5308,7 +5269,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
     },
     {
       "id": "sessionize-smartbytes-2027-events",
@@ -5345,7 +5306,44 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-14"
+      "lastUpdated": "2026-12-16"
+    },
+    {
+      "id": "sessionize-technexus-community-blr",
+      "name": "TechNexus Community Bengaluru 2027",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-12-11",
+      "deadlineDate": "2027-12-11",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/technexus-community-blr/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.67,
+      "matchScore": 12,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Azure",
+        "AI Engineering",
+        "RAG / MCP",
+        "Microsoft Data"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-16"
     }
   ]
 };
