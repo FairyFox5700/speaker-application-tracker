@@ -4,7 +4,7 @@
   root.ConfsTechOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2026-12-16T01:34:01.280776+00:00",
+  "generatedAt": "2026-12-16T16:19:37.348459+00:00",
   "cutoff": "2026-12-16",
   "checkedFiles": 24,
   "missingFiles": 8,
