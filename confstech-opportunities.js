@@ -4,8 +4,8 @@
   root.ConfsTechOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2026-12-23T12:42:00.765503+00:00",
-  "cutoff": "2026-12-23",
+  "generatedAt": "2026-12-24T12:48:01.042884+00:00",
+  "cutoff": "2026-12-24",
   "checkedFiles": 24,
   "missingFiles": 8,
   "retainedCount": 5,
@@ -43,7 +43,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-23"
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "confstech-ai-coding-summit-asia-2027",
@@ -77,7 +77,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-23"
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "confstech-3rd-international-conference-on-artificial-intelligence-and-data-science-2027",
@@ -111,7 +111,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-23"
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "confstech-ai-in-production-2027",
@@ -145,7 +145,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-23"
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "confstech-accelerate-tomorrow-ai-summit-2027",
@@ -179,7 +179,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-23"
+      "lastUpdated": "2026-12-24"
     }
   ]
 };
