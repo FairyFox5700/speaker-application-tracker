@@ -4,9 +4,9 @@
   root.SessionizePublicOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2026-12-29T13:58:49.808529+00:00",
-  "cutoff": "2026-12-29",
-  "candidatePages": 792,
+  "generatedAt": "2026-12-30T13:11:03.774569+00:00",
+  "cutoff": "2026-12-30",
+  "candidatePages": 793,
   "retainedCount": 150,
   "minimumMatchScore": 11,
   "errorCount": 0,
@@ -14,7 +14,7 @@
   "items": [
     {
       "id": "sessionize-global-power-platform-ndac",
-      "name": "Global Power Platform & Agent Bootcamp 2027: NDAC - Bengaluru",
+      "name": "https://sessionize.com/global-power-platform-ndac/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-30",
       "deadlineDate": "2026-12-30",
@@ -47,11 +47,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-sqlday-2027",
-      "name": "SQLDay 2027",
+      "name": "https://sessionize.com/sqlday-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-10",
       "deadlineDate": "2026-12-31",
@@ -87,11 +87,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-data-saturday-croatia-2027",
-      "name": "Data Saturday Croatia 2027",
+      "name": "https://sessionize.com/data-saturday-croatia-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-12",
       "deadlineDate": "2026-12-31",
@@ -126,11 +126,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ai-engineering-summit-2027",
-      "name": "Agentic AI Engineering Summit - Casablanca",
+      "name": "https://sessionize.com/ai-engineering-summit-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-23",
       "deadlineDate": "2026-12-31",
@@ -165,11 +165,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-copilot-collective-oc",
-      "name": "Copilot Collective OC",
+      "name": "https://sessionize.com/copilot-collective-oc/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -203,11 +203,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-germany-2027",
-      "name": "Global Power Platform Bootcamp Germany",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2026-12-31",
@@ -242,11 +242,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-wpngermany",
-      "name": "Workplace Ninjas Germany 2027",
+      "name": "https://sessionize.com/wpngermany/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -280,11 +280,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-cloud-native-south-florida",
-      "name": "Cloud Native South Florida (CNCF Community Chapter)",
+      "name": "https://sessionize.com/cloud-native-south-florida/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -319,11 +319,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-microsoft-intelligence-data-platform-es",
-      "name": "Microsoft Intelligence Data Platform Spanish Meetup Group",
+      "name": "https://sessionize.com/microsoft-intelligence-data-platform-es/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -358,11 +358,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-women-in-tech-malaga-conference-2027",
-      "name": "Women in Tech Málaga Conference 2027",
+      "name": "https://sessionize.com/women-in-tech-malaga-conference-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-22",
       "deadlineDate": "2026-12-31",
@@ -397,11 +397,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ai-governance-and-data-security-show",
-      "name": "AI Governance and Data Security Show",
+      "name": "https://sessionize.com/ai-governance-and-data-security-show/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -435,11 +435,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-azuresingapore2026",
-      "name": "Singapore Microsoft Azure, M365 & Power Platform",
+      "name": "https://sessionize.com/azuresingapore2026/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -473,11 +473,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-cloud-native-ecuador",
-      "name": "Cloud Native Ecuador (CNCF Ecuador's Chapters).",
+      "name": "https://sessionize.com/cloud-native-ecuador/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -511,11 +511,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-house-of-fabric",
-      "name": "House Of Fabric",
+      "name": "https://sessionize.com/house-of-fabric/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -548,48 +548,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
-    },
-    {
-      "id": "sessionize-microsoft-fabric-usergroup-austria",
-      "name": "Microsoft Fabric & Power Bi User Group Austria",
-      "category": "Sessionize opportunity",
-      "eventDate": "2026-12-31",
-      "deadlineDate": "2026-12-31",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "Hybrid",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/microsoft-fabric-usergroup-austria/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.72,
-      "matchScore": 13,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Azure",
-        "Copilot",
-        "AI Engineering",
-        "Microsoft Data"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-microsoft-fabric-builders-hub-hyderabad",
-      "name": "Microsoft Fabric Builders Hub Hyderabad",
+      "name": "https://sessionize.com/microsoft-fabric-builders-hub-hyderabad/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -622,11 +585,48 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "sessionize-microsoft-fabric-usergroup-austria",
+      "name": "https://sessionize.com/microsoft-fabric-usergroup-austria/",
+      "category": "Sessionize opportunity",
+      "eventDate": "2026-12-31",
+      "deadlineDate": "2026-12-31",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "Hybrid",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/microsoft-fabric-usergroup-austria/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.72,
+      "matchScore": 13,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Azure",
+        "Copilot",
+        "AI Engineering",
+        "Microsoft Data"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-azurepoland",
-      "name": "Azure Poland | Meetups and Workshops",
+      "name": "https://sessionize.com/AzurePoland/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -659,11 +659,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-mtg",
-      "name": "MTG Meetups",
+      "name": "https://sessionize.com/mtg/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -696,11 +696,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-smartbytes",
-      "name": "SmartBytes",
+      "name": "https://sessionize.com/smartbytes/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -733,47 +733,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
-    },
-    {
-      "id": "sessionize-ai-fokus-2027",
-      "name": "AI fokus 2027",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-05-17",
-      "deadlineDate": "2026-12-31",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "In-person",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/ai-fokus-2027/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.61,
-      "matchScore": 11,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Agentic AI",
-        "Azure",
-        "AI Engineering"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-adoption-first-a-microsoft-user-group",
-      "name": "Adoption First – A Microsoft User Group",
+      "name": "https://sessionize.com/adoption-first-a-microsoft-user-group/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -805,11 +769,47 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "sessionize-ai-fokus-2027",
+      "name": "https://sessionize.com/ai-fokus-2027/",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-05-17",
+      "deadlineDate": "2026-12-31",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/ai-fokus-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.61,
+      "matchScore": 11,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dynamicscon-regional-west-canada-2027",
-      "name": "DynamicsCon Regional: West Canada 2027: Call for Sessions @ Sessionize.com",
+      "name": "https://sessionize.com/dynamicscon-regional-west-canada-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-12",
       "deadlineDate": "2026-12-31",
@@ -841,11 +841,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-norwegian-microsoft-tech-community5117",
-      "name": "Norwegian Microsoft Tech Community",
+      "name": "https://sessionize.com/norwegian-microsoft-tech-community5117/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-12-31",
       "deadlineDate": "2026-12-31",
@@ -877,11 +877,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-gppb2027pl",
-      "name": "Global Power Platform & Agent Bootcamp Polish Edition 2027",
+      "name": "https://sessionize.com/gppb2027pl/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-03",
@@ -915,11 +915,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-practically-ai-january-2027-lightning-talks",
-      "name": "Practically AI: January 2027 Lightning Talks",
+      "name": "https://sessionize.com/practically-ai-january-2027-lightning-talks/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-21",
       "deadlineDate": "2027-01-03",
@@ -952,11 +952,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-cncf-hosted-co-located-events-europe-2027",
-      "name": "CNCF-Hosted Co-located Events Europe 2027",
+      "name": "https://sessionize.com/cncf-hosted-co-located-events-europe-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-14",
       "deadlineDate": "2027-01-04",
@@ -990,11 +990,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-agent-bootcamp",
-      "name": "Global Power Platform & Agent Bootcamp Bulgaria 2027",
+      "name": "https://sessionize.com/global-power-platform-agent-bootcamp/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-01-04",
@@ -1026,11 +1026,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-power-pages-dev-summit-2027",
-      "name": "POWER PAGES DEV SUMMIT 2027",
+      "name": "https://sessionize.com/POWER-PAGES-DEV-SUMMIT-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-09",
       "deadlineDate": "2027-01-05",
@@ -1064,11 +1064,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-teamscommunityday-2027",
-      "name": "TeamsCommunityDay 2027",
+      "name": "https://sessionize.com/teamscommunityday-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-28",
       "deadlineDate": "2027-01-07",
@@ -1101,11 +1101,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-arlington-microsoft-fabric-user-group",
-      "name": "Arlington Microsoft Fabric User Group Session",
+      "name": "https://sessionize.com/arlington-microsoft-fabric-user-group/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-07",
       "deadlineDate": "2027-01-07",
@@ -1138,11 +1138,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-workplace-ninjas-norway-2027",
-      "name": "Workplace Ninjas Norway 2027",
+      "name": "https://sessionize.com/workplace-ninjas-norway-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-20",
       "deadlineDate": "2027-01-08",
@@ -1177,11 +1177,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-nashville2027",
-      "name": "Nashville Microsoft AI Community Day 2027",
+      "name": "https://sessionize.com/nashville2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-02",
       "deadlineDate": "2027-01-08",
@@ -1215,11 +1215,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-umbraco-spark-2027",
-      "name": "Umbraco Spark 2027",
+      "name": "https://sessionize.com/umbraco-spark-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-19",
       "deadlineDate": "2027-01-08",
@@ -1252,11 +1252,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-fcaic",
-      "name": "Flutter Community AI Circle Live Stream 💙🐦",
+      "name": "https://sessionize.com/fcaic/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-09",
       "deadlineDate": "2027-01-09",
@@ -1289,11 +1289,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-jax-architecture-summit",
-      "name": "JAX Architecture Summit",
+      "name": "https://sessionize.com/jax-architecture-summit/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-14",
       "deadlineDate": "2027-01-09",
@@ -1327,11 +1327,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-january-gdg-meetup",
-      "name": "January GDG Meetup",
+      "name": "https://sessionize.com/january-gdg-meetup/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-26",
       "deadlineDate": "2027-01-09",
@@ -1364,11 +1364,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-2027-schweiz",
-      "name": "Global Power Platform Bootcamp 2027 | Switzerland Edition - #GPPBCH",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-2027-schweiz/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-10",
@@ -1404,11 +1404,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-tirana-20",
-      "name": "Global Power Platform Bootcamp Tirana 2027",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-tirana-20/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-01-10",
@@ -1441,48 +1441,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
-    },
-    {
-      "id": "sessionize-iceberg-summit-2027",
-      "name": "Iceberg Summit 2027",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-05-19",
-      "deadlineDate": "2027-01-10",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "In-person",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/iceberg-summit-2027/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.67,
-      "matchScore": 12,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Agentic AI",
-        "Azure",
-        "AI Engineering",
-        "Cloud / DevOps"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dxday-2027-ai-edition",
-      "name": "dxday 2027 - AI Edition",
+      "name": "https://sessionize.com/dxday-2027-AI-edition/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-12",
       "deadlineDate": "2027-01-10",
@@ -1515,11 +1478,48 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "sessionize-iceberg-summit-2027",
+      "name": "https://sessionize.com/iceberg-summit-2027/",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-05-19",
+      "deadlineDate": "2027-01-10",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/iceberg-summit-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.67,
+      "matchScore": 12,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering",
+        "Cloud / DevOps"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-pytorch-conference-europe-2027",
-      "name": "PyTorch Conference Europe 2027",
+      "name": "https://sessionize.com/pytorch-conference-europe-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-08",
       "deadlineDate": "2027-01-10",
@@ -1551,11 +1551,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-eppc27",
-      "name": "European Power Platform Conference (EPPC27)",
+      "name": "https://sessionize.com/eppc27/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-14",
       "deadlineDate": "2027-01-13",
@@ -1589,11 +1589,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-east-of-england-summit-2027",
-      "name": "East of England Summit 2027",
+      "name": "https://sessionize.com/east-of-england-summit-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-30",
       "deadlineDate": "2027-01-14",
@@ -1626,11 +1626,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-inspiring-women-in-tech",
-      "name": "Inspiring Women in Tech",
+      "name": "https://sessionize.com/Inspiring_Women_in_Tech/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-01",
       "deadlineDate": "2027-01-15",
@@ -1666,11 +1666,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-agent-bootcamp-2",
-      "name": "Global Power Platform & Agent Bootcamp 2027 - Cali",
+      "name": "https://sessionize.com/global-power-platform-agent-bootcamp-2/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-15",
@@ -1703,11 +1703,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-lima-2027",
-      "name": "Global Power Platform & Agent Bootcamp Lima 2027",
+      "name": "https://sessionize.com/global-power-platform-lima-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-15",
@@ -1740,119 +1740,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
-    },
-    {
-      "id": "sessionize-azure-ai-connect-2027",
-      "name": "Azure AI Connect 2027",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-03-02",
-      "deadlineDate": "2027-01-15",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "Online",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/azure-ai-connect-2027/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.61,
-      "matchScore": 11,
-      "travelSupport": "Online / no trip",
-      "travelDetails": "Online event; no travel is required.",
-      "topics": [
-        "Agentic AI",
-        "Azure",
-        "AI Engineering"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
-    },
-    {
-      "id": "sessionize-rubyconf-2027",
-      "name": "RubyConf 2027",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-05-24",
-      "deadlineDate": "2027-01-15",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "In-person",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/rubyconf-2027/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.61,
-      "matchScore": 11,
-      "travelSupport": "Not stated",
-      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
-      "topics": [
-        "Agentic AI",
-        "Azure",
-        "AI Engineering"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
-    },
-    {
-      "id": "sessionize-scottish-microsoft-security-commu",
-      "name": "Scottish Microsoft Security Community",
-      "category": "Sessionize opportunity",
-      "eventDate": "2027-01-15",
-      "deadlineDate": "2027-01-15",
-      "deadlineTimezone": "UTC",
-      "location": "Location not stated",
-      "deliveryMode": "Online",
-      "sourceType": "Sessionize public CFP",
-      "source": "Sessionize public open CFP",
-      "sourceUrl": "https://sessionize.com/scottish-microsoft-security-commu/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.61,
-      "matchScore": 11,
-      "travelSupport": "Online / no trip",
-      "travelDetails": "Online event; no travel is required.",
-      "topics": [
-        "Azure",
-        "Copilot",
-        "AI Engineering"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ampday-lausanne-2027",
-      "name": "aMP Day Lausanne 2027",
+      "name": "https://sessionize.com/ampday-lausanne-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-03",
       "deadlineDate": "2027-01-15",
@@ -1884,11 +1776,119 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "sessionize-azure-ai-connect-2027",
+      "name": "https://sessionize.com/azure-ai-connect-2027/",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-03-02",
+      "deadlineDate": "2027-01-15",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "Online",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/azure-ai-connect-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.61,
+      "matchScore": 11,
+      "travelSupport": "Online / no trip",
+      "travelDetails": "Online event; no travel is required.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "sessionize-rubyconf-2027",
+      "name": "https://sessionize.com/rubyconf-2027/",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-05-24",
+      "deadlineDate": "2027-01-15",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "In-person",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/rubyconf-2027/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.61,
+      "matchScore": 11,
+      "travelSupport": "Not stated",
+      "travelDetails": "Speaker travel support is not stated on the public CFP page.",
+      "topics": [
+        "Agentic AI",
+        "Azure",
+        "AI Engineering"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "sessionize-scottish-microsoft-security-commu",
+      "name": "https://sessionize.com/scottish-microsoft-security-commu/",
+      "category": "Sessionize opportunity",
+      "eventDate": "2027-01-15",
+      "deadlineDate": "2027-01-15",
+      "deadlineTimezone": "UTC",
+      "location": "Location not stated",
+      "deliveryMode": "Online",
+      "sourceType": "Sessionize public CFP",
+      "source": "Sessionize public open CFP",
+      "sourceUrl": "https://sessionize.com/scottish-microsoft-security-commu/",
+      "sourceStatus": "CFP open",
+      "sourceScore": 0.61,
+      "matchScore": 11,
+      "travelSupport": "Online / no trip",
+      "travelDetails": "Online event; no travel is required.",
+      "topics": [
+        "Azure",
+        "Copilot",
+        "AI Engineering"
+      ],
+      "audience": [
+        "Developers",
+        "Architects",
+        "Engineering leaders"
+      ],
+      "status": "Not started",
+      "priority": "Medium",
+      "matchedTalkIds": [],
+      "nextAction": "Review the CFP and submit the best-matching talk.",
+      "notes": "",
+      "submittedAt": "",
+      "confirmationReference": "",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-agentic-ai-santo-domingo",
-      "name": "Agentic AI Santo Domingo",
+      "name": "https://sessionize.com/agentic-ai-santo-domingo/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-23",
       "deadlineDate": "2027-01-16",
@@ -1922,11 +1922,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-collab-rewired-26",
-      "name": "Collab Rewired",
+      "name": "https://sessionize.com/collab-rewired-26/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-04",
       "deadlineDate": "2027-01-16",
@@ -1959,11 +1959,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-van",
-      "name": "Global Power Platform & Agent Bootcamp 2027 - Vancouver",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-van/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-16",
@@ -1996,11 +1996,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-aaifkolkata",
-      "name": "Pods & Prompts",
+      "name": "https://sessionize.com/aaifkolkata/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-23",
       "deadlineDate": "2027-01-16",
@@ -2033,11 +2033,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-techmang27-professional-edition",
-      "name": "TechMang27 - Professional Edition",
+      "name": "https://sessionize.com/techmang27-professional-edition/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-23",
       "deadlineDate": "2027-01-17",
@@ -2071,11 +2071,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ndc-oslo-2027",
-      "name": "NDC Oslo 2027",
+      "name": "https://sessionize.com/ndc-oslo-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-31",
       "deadlineDate": "2027-01-17",
@@ -2108,11 +2108,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-techmang27-student-edition",
-      "name": "TechMang27 - Student Edition",
+      "name": "https://sessionize.com/techmang27-student-edition/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-23",
       "deadlineDate": "2027-01-17",
@@ -2144,11 +2144,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-ai-bootcamp-castellon-2027",
-      "name": "Global AI Bootcamp 2027 - Castellón",
+      "name": "https://sessionize.com/global-ai-bootcamp-castellon-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-01-18",
@@ -2181,11 +2181,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-castellon-2027",
-      "name": "Global Power Platform Bootcamp 2027 - Castellón",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-castellon-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-01-18",
@@ -2218,11 +2218,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-agent-substrate-day-barcelona",
-      "name": "ATECon 2027: Barcelona",
+      "name": "https://sessionize.com/agent-substrate-day-barcelona/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-15",
       "deadlineDate": "2027-01-18",
@@ -2254,11 +2254,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ai-devworld-new-york-2027",
-      "name": "AI DevWorld New York 2027",
+      "name": "https://sessionize.com/ai-devworld-new-york-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-15",
       "deadlineDate": "2027-01-21",
@@ -2291,11 +2291,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-powerplatform-bootcamp-valencia-2027",
-      "name": "Powerplatform Bootcamp - Valencia 2027",
+      "name": "https://sessionize.com/powerplatform-bootcamp-valencia-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-21",
@@ -2328,11 +2328,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-developerweek-new-york-2027",
-      "name": "DeveloperWeek New York 2027",
+      "name": "https://sessionize.com/developerweek-new-york-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-15",
       "deadlineDate": "2027-01-22",
@@ -2368,11 +2368,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-makeit-ai-jcon-2027",
-      "name": "MakeIT AI 2027",
+      "name": "https://sessionize.com/makeit-ai-jcon-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-24",
       "deadlineDate": "2027-01-22",
@@ -2407,11 +2407,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-2027edomex",
-      "name": "Global Power Platform Bootcamp 2027, Estado de Mexico",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-2027edomex/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-01-22",
@@ -2444,11 +2444,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-globalpowerplatformbootcamp-2027queretaro",
-      "name": "Global Power Platform Bootcamp 2027, Queretaro",
+      "name": "https://sessionize.com/globalpowerplatformbootcamp-2027Queretaro/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-01-22",
@@ -2481,11 +2481,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-node-by-sharegate",
-      "name": "Node | An AI & Microsoft 365 Event",
+      "name": "https://sessionize.com/node-by-sharegate/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-10",
       "deadlineDate": "2027-01-22",
@@ -2517,11 +2517,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-wipseries",
-      "name": "Women In Power Series 2027",
+      "name": "https://sessionize.com/wipseries/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-24",
       "deadlineDate": "2027-01-24",
@@ -2554,11 +2554,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-n27cl",
-      "name": "Nerdearla Chile 2027",
+      "name": "https://sessionize.com/n27cl/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-15",
       "deadlineDate": "2027-01-24",
@@ -2591,11 +2591,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-data-ai-costarica",
-      "name": "Data & Ai Costa Rica - Reunión Mensual (Presencial)",
+      "name": "https://sessionize.com/data_Ai_CostaRica/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-25",
       "deadlineDate": "2027-01-25",
@@ -2629,11 +2629,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-gum365-communitydays-trimestriels",
-      "name": "M365 Community Days Montréal - Sessions trimestrielles",
+      "name": "https://sessionize.com/gum365-communitydays-trimestriels/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-27",
       "deadlineDate": "2027-01-27",
@@ -2665,11 +2665,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-techorama-2027-belgium",
-      "name": "Techorama 2027",
+      "name": "https://sessionize.com/techorama-2027-belgium/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-03",
       "deadlineDate": "2027-01-29",
@@ -2703,11 +2703,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-up-powerbiclub",
-      "name": "Microsoft Fabric Thursdays Expert Series - 2025",
+      "name": "https://sessionize.com/up-powerbiclub/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-01-30",
       "deadlineDate": "2027-01-30",
@@ -2743,11 +2743,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-data-point-prague-2027",
-      "name": "Data Point Prague 2027",
+      "name": "https://sessionize.com/data-point-prague-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-19",
       "deadlineDate": "2027-01-31",
@@ -2782,11 +2782,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-devfest-budapest-2026-on-campus",
-      "name": "DevFest Budapest Conference",
+      "name": "https://sessionize.com/devfest-budapest-2026-on-campus/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-27",
       "deadlineDate": "2027-01-31",
@@ -2821,11 +2821,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-azure-portugal-2027",
-      "name": "Global Azure Portugal 2027",
+      "name": "https://sessionize.com/global-azure-portugal-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-10",
       "deadlineDate": "2027-01-31",
@@ -2860,11 +2860,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-ai-bootcamp-2027-valencia",
-      "name": "Global AI Bootcamp 2027 · Valencia",
+      "name": "https://sessionize.com/global-ai-bootcamp-2027-valencia/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-06",
       "deadlineDate": "2027-01-31",
@@ -2897,11 +2897,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-azure-torino-2027",
-      "name": "Global Azure Torino 2027",
+      "name": "https://sessionize.com/global-azure-torino-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-10",
       "deadlineDate": "2027-01-31",
@@ -2935,11 +2935,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ai-community-conference-dallas-2027",
-      "name": "AI Community Conference - Dallas, 2027",
+      "name": "https://sessionize.com/ai-community-conference-dallas-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-05",
       "deadlineDate": "2027-01-31",
@@ -2972,11 +2972,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-data-conference-switzerland-2027",
-      "name": "Data Conference Switzerland 2027",
+      "name": "https://sessionize.com/data-conference-switzerland-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-21",
       "deadlineDate": "2027-01-31",
@@ -3009,11 +3009,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-gppb-pune-2027",
-      "name": "Global Power Platform Bootcamp, Pune 2027 (In-Person)",
+      "name": "https://sessionize.com/gppb-pune-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-01-31",
@@ -3046,11 +3046,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-bizappslatamsummit-27",
-      "name": "BizAppsLATAMSummit - 27 Medellin",
+      "name": "https://sessionize.com/bizappslatamsummit-27/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-02",
       "deadlineDate": "2027-01-31",
@@ -3082,11 +3082,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ispe-nordic-quality-summit-2027",
-      "name": "ISPE Nordic Quality Summit 2027",
+      "name": "https://sessionize.com/ispe-nordic-quality-summit-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-06",
       "deadlineDate": "2027-01-31",
@@ -3118,11 +3118,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-replay-2027",
-      "name": "Replay 2027",
+      "name": "https://sessionize.com/replay-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-17",
       "deadlineDate": "2027-01-31",
@@ -3154,11 +3154,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-west-michigan-m365-community-day-2026-c",
-      "name": "West Michigan M365 Community Day 2027",
+      "name": "https://sessionize.com/west-michigan-m365-community-day-2026-c/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-25",
       "deadlineDate": "2027-01-31",
@@ -3190,11 +3190,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-malaga-2027",
-      "name": "Global Power Platform Bootcamp Malaga - 2027",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-malaga-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-02-01",
@@ -3227,11 +3227,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-span-cyber-security-arena-2027",
-      "name": "Span Cyber Security Arena 2027",
+      "name": "https://sessionize.com/span-cyber-security-arena-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-14",
       "deadlineDate": "2027-02-01",
@@ -3264,11 +3264,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-power-platform-bootcamp-buenos-aires-2027",
-      "name": "GLOBAL POWER PLATFORM BOOTCAMP 2027 | BUENOS AIRES",
+      "name": "https://sessionize.com/power-platform-bootcamp-buenos-aires-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-02-02",
@@ -3303,11 +3303,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-power-platform-bootcamp-2027-aba",
-      "name": "Global Power Platform & Agentic AI Summit Aba, 2027, Nigeria",
+      "name": "https://sessionize.com/global-power-platform-bootcamp-2027-aba/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-02-05",
@@ -3341,11 +3341,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-acdau-2027-online",
-      "name": "AWS Community Day Australia 2027 - Online",
+      "name": "https://sessionize.com/acdau-2027-online/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-20",
       "deadlineDate": "2027-02-07",
@@ -3380,11 +3380,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-soug-day-bern-2027",
-      "name": "SOUG Day Bern 2027",
+      "name": "https://sessionize.com/soug-day-bern-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-05",
       "deadlineDate": "2027-02-07",
@@ -3418,11 +3418,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-databricks-skane-meetup-feb-2027",
-      "name": "Databricks Skåne Meetup, February 2027",
+      "name": "https://sessionize.com/databricks-skane-meetup-feb-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-25",
       "deadlineDate": "2027-02-07",
@@ -3455,11 +3455,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-platformcon-live-day-london-2027",
-      "name": "PlatformCon Live Day London 2027",
+      "name": "https://sessionize.com/platformcon-live-day-london-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-22",
       "deadlineDate": "2027-02-07",
@@ -3492,11 +3492,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-platformcon-new-york-2027",
-      "name": "PlatformCon Live Day New York 2027",
+      "name": "https://sessionize.com/platformcon-new-york-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-24",
       "deadlineDate": "2027-02-07",
@@ -3529,11 +3529,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-platformcon-virtual-2027",
-      "name": "PlatformCon Virtual 2027",
+      "name": "https://sessionize.com/platformcon-virtual-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-21",
       "deadlineDate": "2027-02-07",
@@ -3566,11 +3566,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-agenticcon-berlin-2027",
-      "name": "AgenticCon Berlin 2027",
+      "name": "https://sessionize.com/agenticcon-berlin-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-02",
       "deadlineDate": "2027-02-07",
@@ -3602,11 +3602,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-agenticcon-berlin-public-sector-2027",
-      "name": "AgenticCon Berlin Public Sector 2027",
+      "name": "https://sessionize.com/agenticcon-berlin-public-sector-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-02",
       "deadlineDate": "2027-02-07",
@@ -3638,11 +3638,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-pytorch-conference-europe-2027-posters",
-      "name": "PyTorch Conference Europe 2027 - POSTER SESSIONS",
+      "name": "https://sessionize.com/pytorch-conference-europe-2027-posters/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-08",
       "deadlineDate": "2027-02-07",
@@ -3674,11 +3674,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-gppb-dubai-2027",
-      "name": "Global Power Platform Bootcamp 2027 Dubai",
+      "name": "https://sessionize.com/gppb-dubai-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-20",
       "deadlineDate": "2027-02-12",
@@ -3713,11 +3713,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-gppb-2027-caba",
-      "name": "Global_Power_Platform _& _Agent _Bootcamp 2027 - Ciudad Autónoma de Buenos Aires",
+      "name": "https://sessionize.com/gppb-2027-caba/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-19",
       "deadlineDate": "2027-02-12",
@@ -3750,11 +3750,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-data-analytic-group-gppbvizag-2027",
-      "name": "Global Power Platform Bootcamp 2027 – Vizag Edition",
+      "name": "https://sessionize.com/data-analytic-group-gppbvizag-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-02-14",
       "deadlineDate": "2027-02-14",
@@ -3788,11 +3788,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-agentic-azure-insights",
-      "name": "Agentic Azure Insights",
+      "name": "https://sessionize.com/agentic-azure-insights/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-01",
       "deadlineDate": "2027-02-14",
@@ -3826,11 +3826,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-kcd-helsinki-2027",
-      "name": "KCD Helsinki 2027",
+      "name": "https://sessionize.com/kcd-helsinki-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-19",
       "deadlineDate": "2027-02-15",
@@ -3864,11 +3864,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-innovate-qa-2027",
-      "name": "Innovate QA 2027",
+      "name": "https://sessionize.com/innovate-qa-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-04",
       "deadlineDate": "2027-02-17",
@@ -3900,11 +3900,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-tech-tactics-in-education-spring-2027",
-      "name": "Tech Tactics in Education Spring 2027: What's Next in AI and Education IT",
+      "name": "https://sessionize.com/tech-tactics-in-education-spring-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-04",
       "deadlineDate": "2027-02-19",
@@ -3937,11 +3937,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-orlando-code-camp-2027",
-      "name": "Orlando Code Camp 2027",
+      "name": "https://sessionize.com/orlando-code-camp-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-17",
       "deadlineDate": "2027-02-28",
@@ -3977,11 +3977,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-m365-saturday-pune-2027",
-      "name": "M365 Saturday, Pune 2027 (In-Person)",
+      "name": "https://sessionize.com/m365-saturday-pune-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-13",
       "deadlineDate": "2027-02-28",
@@ -4016,11 +4016,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ssugcro27",
-      "name": "SQL Server User Group Croatia '27",
+      "name": "https://sessionize.com/ssugcro27/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-11-16",
       "deadlineDate": "2027-02-28",
@@ -4055,11 +4055,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-oaiconference-2027",
-      "name": "Optimized AI Conference 2027",
+      "name": "https://sessionize.com/OAIConference-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-31",
       "deadlineDate": "2027-02-28",
@@ -4092,11 +4092,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-wearedevelopers-world-congress-2027-eu",
-      "name": "WeAreDevelopers World Congress 2027 - Europe",
+      "name": "https://sessionize.com/wearedevelopers-world-congress-2027-eu/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-07-14",
       "deadlineDate": "2027-02-28",
@@ -4130,11 +4130,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-azure-collabdays",
-      "name": "Global Azure & CollabDays 2027",
+      "name": "https://sessionize.com/global-azure-collabdays/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-09",
       "deadlineDate": "2027-02-28",
@@ -4167,11 +4167,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-percona-live-bayarea-2027",
-      "name": "Percona Live Bay Area 2027",
+      "name": "https://sessionize.com/percona-live-BayArea-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-11",
       "deadlineDate": "2027-03-05",
@@ -4204,11 +4204,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-percona-live-bay-area-2027-copy",
-      "name": "Percona Live Europe 2027",
+      "name": "https://sessionize.com/percona-live-bay-area-2027-copy/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-05",
       "deadlineDate": "2027-03-05",
@@ -4241,11 +4241,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-washington-dc-power-platform-user-group",
-      "name": "Washington DC Power Platform User Group (virtual)",
+      "name": "https://sessionize.com/washington-dc-power-platform-user-group/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-12",
       "deadlineDate": "2027-03-12",
@@ -4278,11 +4278,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dynamicscon-regional-latam-2027",
-      "name": "DynamicsCon Regional: LATAM 2027: Call for Sessions @ Sessionize.com",
+      "name": "https://sessionize.com/dynamicscon-regional-latam-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-07-07",
       "deadlineDate": "2027-03-19",
@@ -4314,11 +4314,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-atlanta-cloudai-conference-2027",
-      "name": "Atlanta Cloud+AI Conference 2027",
+      "name": "https://sessionize.com/atlanta-cloudai-conference-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-24",
       "deadlineDate": "2027-03-24",
@@ -4354,11 +4354,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dayofdatajax",
-      "name": "Day of Data Jacksonville 2027",
+      "name": "https://sessionize.com/dayofdatajax/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-14",
       "deadlineDate": "2027-03-31",
@@ -4392,11 +4392,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-genesys-ai",
-      "name": "Genesys AI",
+      "name": "https://sessionize.com/genesys-ai/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-03-31",
       "deadlineDate": "2027-03-31",
@@ -4428,11 +4428,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-ai-native-devcon-ldn-2027",
-      "name": "AI Native DevCon London 2027",
+      "name": "https://sessionize.com/ai-native-devcon-ldn-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-07",
       "deadlineDate": "2027-04-30",
@@ -4465,11 +4465,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-wearedevelopers-world-congress-2027-no",
-      "name": "WeAreDevelopers World Congress 2027 - North America",
+      "name": "https://sessionize.com/wearedevelopers-world-congress-2027-no/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-28",
       "deadlineDate": "2027-04-30",
@@ -4503,11 +4503,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-copilotverse-global-user-group",
-      "name": "Copilotverse Global User Group",
+      "name": "https://sessionize.com/copilotverse-global-user-group/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-04-30",
       "deadlineDate": "2027-04-30",
@@ -4539,11 +4539,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-power-platform-user-group-albania",
-      "name": "Power Platform User Group Albania",
+      "name": "https://sessionize.com/power-platform-user-group-albania/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-05-31",
       "deadlineDate": "2027-05-31",
@@ -4576,11 +4576,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dynamicscon-regional-midwest-usa",
-      "name": "DynamicsCon Regional: Midwest USA 2027",
+      "name": "https://sessionize.com/dynamicscon-regional-midwest-USA/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-08-31",
       "deadlineDate": "2027-05-31",
@@ -4612,11 +4612,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-stl-m365-ug",
-      "name": "St. Louis Microsoft 365 User Group",
+      "name": "https://sessionize.com/stl-m365-ug/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-01",
       "deadlineDate": "2027-06-01",
@@ -4648,11 +4648,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-bsides-krakow-2027",
-      "name": "BSides Kraków 2027",
+      "name": "https://sessionize.com/bsides-krakow-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-18",
       "deadlineDate": "2027-06-30",
@@ -4687,11 +4687,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-global-ai-community-seattle",
-      "name": "Global AI Community - Seattle",
+      "name": "https://sessionize.com/global-ai-community-seattle/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-30",
       "deadlineDate": "2027-06-30",
@@ -4725,11 +4725,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-gdg-brescia-meetup",
-      "name": "GDG Brescia meetup",
+      "name": "https://sessionize.com/gdg-brescia-meetup/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-30",
       "deadlineDate": "2027-06-30",
@@ -4763,11 +4763,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dugnewjersey",
-      "name": "Dynamics User Group: New Jersey",
+      "name": "https://sessionize.com/DUGNewJersey/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-06-30",
       "deadlineDate": "2027-06-30",
@@ -4799,11 +4799,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-clt-data",
-      "name": "Charlotte Data and AI Monthly Usergroup Meetings",
+      "name": "https://sessionize.com/clt-data/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-01",
       "deadlineDate": "2027-09-01",
@@ -4838,11 +4838,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-vllm-meetup-toronto",
-      "name": "vLLM Toronto Meetup",
+      "name": "https://sessionize.com/vllm-meetup-toronto/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-05",
       "deadlineDate": "2027-09-05",
@@ -4874,11 +4874,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-azure-user-group-vadodara",
-      "name": "Azure User Group Vadodara",
+      "name": "https://sessionize.com/azure-user-group-vadodara/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-11",
       "deadlineDate": "2027-09-11",
@@ -4911,11 +4911,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dev-talk",
-      "name": "{dev.talk}",
+      "name": "https://sessionize.com/dev-talk/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-18",
       "deadlineDate": "2027-09-18",
@@ -4951,11 +4951,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-london-ai-usergroup",
-      "name": "London AI UserGroup",
+      "name": "https://sessionize.com/london-ai-usergroup/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-09-30",
       "deadlineDate": "2027-09-30",
@@ -4988,11 +4988,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-codingbunker",
-      "name": "Coding Bunker Meetup",
+      "name": "https://sessionize.com/codingbunker/",
       "category": "Sessionize opportunity",
       "eventDate": "2026-10-01",
       "deadlineDate": "2027-10-01",
@@ -5026,11 +5026,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-comunidad-costa-rica-power-bi-26-27",
-      "name": "Comunidad Costa Rica Power BI 26-27",
+      "name": "https://sessionize.com/comunidad-costa-rica-power-bi-26-27/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-14",
       "deadlineDate": "2027-10-14",
@@ -5063,11 +5063,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-claude-community-vienna",
-      "name": "Claude Community Vienna",
+      "name": "https://sessionize.com/claude-community-vienna/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-20",
       "deadlineDate": "2027-10-20",
@@ -5100,11 +5100,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-nwscug",
-      "name": "Northwest System Center User Group (NWSCUG)",
+      "name": "https://sessionize.com/nwscug/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-21",
       "deadlineDate": "2027-10-21",
@@ -5136,11 +5136,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-power-bi-and-fabric-manchester-ug-2026",
-      "name": "Fabric Manchester UG 2027",
+      "name": "https://sessionize.com/power-bi-and-fabric-manchester-ug-2026/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-28",
       "deadlineDate": "2027-10-28",
@@ -5173,11 +5173,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-cincydata",
-      "name": "CincyData",
+      "name": "https://sessionize.com/cincydata/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-31",
       "deadlineDate": "2027-10-31",
@@ -5211,11 +5211,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-devtalks-podcast",
-      "name": "DevTalks Podcast",
+      "name": "https://sessionize.com/devtalks-podcast/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-10-31",
       "deadlineDate": "2027-10-31",
@@ -5248,11 +5248,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-workplace-ninjas-denmark-2027",
-      "name": "Workplace Ninjas Denmark 2027",
+      "name": "https://sessionize.com/workplace-ninjas-denmark-2027/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-11-01",
       "deadlineDate": "2027-11-01",
@@ -5284,11 +5284,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-wpninjasbe",
-      "name": "Workplace Ninja User Group Belgium - Meetups 2027",
+      "name": "https://sessionize.com/wpninjasbe/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-11-06",
       "deadlineDate": "2027-11-06",
@@ -5320,11 +5320,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-cloud-native-melbourne",
-      "name": "Cloud Native Melbourne",
+      "name": "https://sessionize.com/cloud-native-melbourne/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-11-09",
       "deadlineDate": "2027-11-09",
@@ -5357,11 +5357,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-aaif-seattle-talks",
-      "name": "AAIF Seattle Talks",
+      "name": "https://sessionize.com/aaif-seattle-talks/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-11-18",
       "deadlineDate": "2027-11-18",
@@ -5393,11 +5393,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-dot-net-liverpool-meetup-speakers-wanted",
-      "name": "Dot Net Liverpool Meetup Speakers Wanted",
+      "name": "https://sessionize.com/dot-net-liverpool-meetup-speakers-wanted/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-11-27",
       "deadlineDate": "2027-11-27",
@@ -5430,11 +5430,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-smartbytes-2027-events",
-      "name": "SmartBytes 2027",
+      "name": "https://sessionize.com/smartbytes-2027-events/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-11-30",
       "deadlineDate": "2027-11-30",
@@ -5467,11 +5467,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-technexus-community-blr",
-      "name": "TechNexus Community Bengaluru 2027",
+      "name": "https://sessionize.com/technexus-community-blr/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-12-11",
       "deadlineDate": "2027-12-11",
@@ -5504,11 +5504,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-austin-acm-meetup",
-      "name": "🎤 ACM / IEEE Austin, Texas: Call for Talks @ Sessionize.com",
+      "name": "https://sessionize.com/austin-acm-meetup/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-12-19",
       "deadlineDate": "2027-12-19",
@@ -5543,11 +5543,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-data-engineers-in-toronto",
-      "name": "Data Engineers in Toronto",
+      "name": "https://sessionize.com/data-engineers-in-toronto/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-12-22",
       "deadlineDate": "2027-12-22",
@@ -5583,11 +5583,11 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "sessionize-houstonppug",
-      "name": "Houston Power Platform User Group",
+      "name": "https://sessionize.com/houstonppug/",
       "category": "Sessionize opportunity",
       "eventDate": "2027-12-24",
       "deadlineDate": "2027-12-24",
@@ -5621,7 +5621,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-29"
+      "lastUpdated": "2026-12-30"
     }
   ]
 };
