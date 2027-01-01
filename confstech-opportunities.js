@@ -4,47 +4,13 @@
   root.ConfsTechOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2026-12-31T13:29:52.902724+00:00",
-  "cutoff": "2026-12-31",
+  "generatedAt": "2027-01-01T13:57:50.545146+00:00",
+  "cutoff": "2027-01-01",
   "checkedFiles": 24,
-  "missingFiles": 8,
-  "retainedCount": 5,
+  "missingFiles": 16,
+  "retainedCount": 4,
   "minimumMatchScore": 2,
   "items": [
-    {
-      "id": "confstech-cityai-by-cityjs-conference-2027",
-      "name": "CityAI by CityJS Conference",
-      "category": "Confs.tech opportunity",
-      "eventDate": "2027-04-21",
-      "deadlineDate": "2026-12-31",
-      "deadlineTimezone": "UTC",
-      "location": "London, U.K.",
-      "deliveryMode": "In-person",
-      "sourceType": "Confs.tech CFP",
-      "source": "Confs.tech open conference dataset",
-      "sourceUrl": "https://sessionize.com/cityai2027/",
-      "sourceStatus": "CFP open",
-      "sourceScore": 0.3,
-      "matchScore": 3,
-      "travelSupport": "Not stated",
-      "travelDetails": "Confs.tech does not publish travel-support details; check the CFP page.",
-      "topics": [
-        "Cloud / DevOps"
-      ],
-      "audience": [
-        "Developers",
-        "Architects",
-        "Engineering leaders"
-      ],
-      "status": "Not started",
-      "priority": "Medium",
-      "matchedTalkIds": [],
-      "nextAction": "Review the CFP and submit the best-matching talk.",
-      "notes": "",
-      "submittedAt": "",
-      "confirmationReference": "",
-      "lastUpdated": "2026-12-31"
-    },
     {
       "id": "confstech-ai-coding-summit-asia-2027",
       "name": "AI Coding Summit Asia",
@@ -77,7 +43,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-31"
+      "lastUpdated": "2027-01-01"
     },
     {
       "id": "confstech-3rd-international-conference-on-artificial-intelligence-and-data-science-2027",
@@ -111,7 +77,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-31"
+      "lastUpdated": "2027-01-01"
     },
     {
       "id": "confstech-ai-in-production-2027",
@@ -145,7 +111,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-31"
+      "lastUpdated": "2027-01-01"
     },
     {
       "id": "confstech-accelerate-tomorrow-ai-summit-2027",
@@ -179,7 +145,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2026-12-31"
+      "lastUpdated": "2027-01-01"
     }
   ]
 };
