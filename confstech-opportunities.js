@@ -4,8 +4,8 @@
   root.ConfsTechOpportunities = data;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "generatedAt": "2027-01-01T13:57:50.545146+00:00",
-  "cutoff": "2027-01-01",
+  "generatedAt": "2027-01-02T12:38:43.772551+00:00",
+  "cutoff": "2027-01-02",
   "checkedFiles": 24,
   "missingFiles": 16,
   "retainedCount": 4,
@@ -43,7 +43,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "confstech-3rd-international-conference-on-artificial-intelligence-and-data-science-2027",
@@ -77,7 +77,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "confstech-ai-in-production-2027",
@@ -111,7 +111,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "confstech-accelerate-tomorrow-ai-summit-2027",
@@ -145,7 +145,7 @@
       "notes": "",
       "submittedAt": "",
       "confirmationReference": "",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     }
   ]
 };
